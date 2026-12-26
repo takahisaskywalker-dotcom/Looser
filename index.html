@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f7f7f5">
+  <title>looser — Your space, your way.</title>
+  <meta name="description" content="looser — A customizable social space.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="app-shell" id="appShell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#home" aria-label="looser home"><span class="brand-mark">l.</span><span>looser</span></a>
+      <nav class="nav-list" id="navList" aria-label="メインメニュー">
+        <a class="nav-item active" href="#home" data-page="home"><span class="nav-icon">⌂</span><span>ホーム</span></a>
+        <a class="nav-item" href="#explore" data-page="explore"><span class="nav-icon">⌕</span><span>見つける</span></a>
+        <a class="nav-item" href="#notifications" data-page="notifications"><span class="nav-icon">♧</span><span>通知</span></a>
+        <a class="nav-item" href="#messages" data-page="messages" data-auth="true"><span class="nav-icon">▤</span><span>メッセージ</span></a>
+        <a class="nav-item" href="#friends" data-page="friends" data-auth="true"><span class="nav-icon">♙</span><span>フレンド</span></a>
+        <a class="nav-item" href="#stories" data-page="stories"><span class="nav-icon">◉</span><span>ストーリー</span></a>
+        <a class="nav-item" href="#videos" data-page="videos"><span class="nav-icon">▷</span><span>動画</span></a>
+        <a class="nav-item" href="#ai" data-page="ai"><span class="nav-icon">✳</span><span>AI studio</span></a>
+        <a class="nav-item" href="#profile" data-page="profile" data-auth="true"><span class="nav-icon">◎</span><span>プロフィール</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="nav-item" href="#settings" data-page="settings"><span class="nav-icon">⚙</span><span>設定</span></a>
+        <button class="profile-mini" id="profileMini">
+          <span class="avatar">L</span><span class="profile-mini-text"><b>ゲスト</b><small>ログインしていません</small></span><span class="more">···</span>
+        </button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-mark">l.</span> looser</div>
+        <div class="topbar-title" id="topbarTitle">ホーム</div>
+        <div class="topbar-actions"><button class="icon-button" aria-label="検索" data-go="explore">⌕</button><button class="login-top" id="topLogin">ログイン</button></div>
+      </header>
+      <div class="content-layout">
+        <section class="feed-column" id="pageContent">
+          <div class="welcome-block">
+            <p class="eyebrow">YOUR SPACE, YOUR WAY.</p>
+            <h1>好きなものが、<br>ここに集まる。</h1>
+            <p class="muted">looserは、自分らしく組み立てられる新しいソーシャルスペース。</p>
+          </div>
+          <div class="composer card">
+            <div class="avatar">G</div>
+            <button class="composer-placeholder" data-auth-action="post">今、何をシェアしたい？</button>
+            <button class="primary-button small" data-auth-action="post">投稿する</button>
+          </div>
+          <div class="feed-tabs"><button class="selected">おすすめ</button><button>フォロー中</button></div>
+          <article class="post card">
+            <div class="post-head"><div class="avatar">A</div><div class="post-author"><b>aki</b><span>@aki_design · 2時間前</span></div><button class="quiet-button">···</button></div>
+            <p class="post-text">新しい場所をつくるなら、使う人が自分の居場所だと思えるものにしたい。</p>
+            <div class="post-actions"><button data-auth-action="like">♡ <span>128</span></button><button data-auth-action="comment">コメント <span>18</span></button><button data-auth-action="share">共有</button></div>
+          </article>
+          <article class="post card">
+            <div class="post-head"><div class="avatar avatar-alt">M</div><div class="post-author"><b>mizu</b><span>@mizu · 5時間前</span></div><button class="quiet-button">···</button></div>
+            <p class="post-text">好きなテーマ、好きな配置。SNSの画面そのものをカスタマイズできるのって楽しそう。</p>
+            <div class="post-actions"><button data-auth-action="like">♡ <span>86</span></button><button data-auth-action="comment">コメント <span>9</span></button><button data-auth-action="share">共有</button></div>
+          </article>
+          <div class="demo-note">これは操作確認用のサンプル投稿です。まだ実際のユーザー投稿や通信には接続されていません。</div>
+        </section>
+        <aside class="right-column">
+          <div class="card side-card"><h3>looserについて</h3><p class="muted">ひとつの場所に、たくさんの可能性を。</p><a href="#about">コンセプトを見る →</a></div>
+          <div class="card side-card"><h3>トレンド</h3><div class="trend"><small>デザイン · 話題</small><b>#自分らしい空間</b></div><div class="trend"><small>コミュニティ · 話題</small><b>#新しいつながり</b></div></div>
+          <div class="footer-links">About　ヘルプ　プライバシー<br>利用規約　© looser</div>
+        </aside>
+      </div>
+    </main>
+  </div>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="auth-drawer" id="authDrawer" aria-hidden="true">
+    <button class="drawer-close" id="closeDrawer" aria-label="閉じる">×</button>
+    <p class="eyebrow">WELCOME TO LOOSER</p>
+    <h2 id="authTitle">続きは、あなたのアカウントで。</h2>
+    <p class="muted" id="authDescription">ログインまたは新規登録して、looserをもっと楽しもう。</p>
+    <div class="auth-tabs"><button class="selected" data-auth-tab="login">ログイン</button><button data-auth-tab="signup">新規登録</button></div>
+    <form id="authForm">
+      <label>メールアドレス<input type="email" placeholder="name@example.com" autocomplete="email" required></label>
+      <label>パスワード<input type="password" placeholder="パスワード" autocomplete="current-password" required minlength="8"></label>
+      <button class="primary-button full" type="submit">ログイン</button>
+    </form>
+    <button class="passkey-button" id="passkeyButton">⌘　パスキーでログイン（準備中）</button>
+    <p class="tiny muted">このデモでは認証・アカウント作成はまだ行われません。</p>
+    <p class="auth-switch muted">アカウントをお持ちでない方は <button data-auth-tab="signup">新規登録</button></p>
+  </aside>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
